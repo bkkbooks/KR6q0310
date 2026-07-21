@@ -19,11 +19,11 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0310_000-X.yaml, hash: 'sha256:2e1a24e6711a9eaed6512679304bde3ef7adeee633e6389fa0a7790eacb62fb4'}
+  - {seq: 0, filename: KR6q0310_000-X.yaml, hash: 'sha256:cd9049c9723886b1b4eca415b0537c4bfc215b03d045679b4b04adbc9ef9989c'}
   - {seq: 1, filename: KR6q0310_001-X.yaml, hash: 'sha256:cbd42a866c7393a97869563584593e78c24525964c5175e392a24b9205b030f9'}
   - {seq: 2, filename: KR6q0310_002-X.yaml, hash: 'sha256:931d2f686a026569dbc325f384a47dd3490fe600cc5544ca2feda91bc25a2a29'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0310_000-X.markers.yaml, hash: 'sha256:4564a4c18056fb763c3d90b2b9df9e9dbc37f4948bbb26018c688a2485dc0c37'}
+  - {seq: 0, role: markers, filename: assets/KR6q0310_000-X.markers.yaml, hash: 'sha256:8ba3356bc2ecf5c27660c1196542eb49ff5dfbdd9f687b812d7c086d524f57e6'}
   - {seq: 1, role: markers, filename: assets/KR6q0310_001-X.markers.yaml, hash: 'sha256:7c1f6699fc6c04f5c6093abe30359f9b79d718fb22a4bc218c4e62062a99c15e'}
   - {seq: 2, role: markers, filename: assets/KR6q0310_002-X.markers.yaml, hash: 'sha256:6583e703b5f3b0ac4721e3df570e20770502d78806c13023e4075965f3d977b4'}
 table_of_contents:
@@ -31,7 +31,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0310_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1376-A 癡絕禪師語錄序
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0310_X_000-mulu-2
     span:
-    - front
+    - body
     - 161
     - 161
   label: 癡絕和尚語錄目次
@@ -1047,4 +1047,4 @@ table_of_contents:
   label: No. 1376-I 癡絕項王像贊
   type: mulu
   level: 1
-hash: sha256:486d3f01da55c3b2c38865458ec878aada0bd5a355bf9cf3816cdb6977644409
+hash: sha256:9eae340327a76e0feae9cb2a792fb953462afcadf4ec8220c0f607bb3d3e203a
